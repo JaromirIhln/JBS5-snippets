@@ -1,0 +1,64 @@
+{
+  "name": "ji-bootstrap5-snippets",
+  "displayName": "Bootstrap 5.3.7 Snippets by Jaromír Ihln",
+  "description": "Kompletní sada snippetů pro Bootstrap 5.3.7 - HTML komponenty s Font Awesome, JavaScript funkcionalita a kompletní stránky",
+  "version": "1.0.0",
+  "publisher": "JaromrIhln",
+  "pricing": "Free",
+  "author": {
+    "name": "Jaromír Ihln"
+  },
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "main": "./extension.js",
+  "categories": [
+    "Snippets"
+  ],
+  "keywords": [
+    "bootstrap",
+    "bootstrap5",
+    "html",
+    "javascript",
+    "utility classes",
+    "snippets",
+    "web development",
+    "frontend",
+    "font awesome"
+  ],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "html",
+        "path": "./snippets/html.json"
+      },
+      {
+        "language": "javascript",
+        "path": "./snippets/javascript.json"
+      },
+      {
+        "language": "typescript",
+        "path": "./snippets/javascript.json"
+      }
+    ]
+  },
+  "activationEvents": [
+    "onLanguage:html",
+    "onLanguage:javascript",
+    "onLanguage:typescript"
+  ],
+  "icon": "images/icon_master.png",
+  "galleryBanner": {
+    "color": "#C80000",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JaromirIhln/JBoostrap-snippets"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/JaromirIhln/JBoostrap-snippets#readme",
+  "bugs": {
+    "url": "https://github.com/JaromirIhln/JBoostrap-snippets/issues"
+  }
+}

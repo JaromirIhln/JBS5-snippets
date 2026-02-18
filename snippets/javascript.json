@@ -1,0 +1,312 @@
+{
+  "Bootstrap 5 Modal Initialize": {
+    "prefix": "js-bs5-modal-init",
+    "body": [
+      "const ${1:myModal} = new bootstrap.Modal(document.getElementById('${2:exampleModal}'), {",
+      "\t${3:backdrop: true,}",
+      "\t${4:keyboard: true,}",
+      "\t${5:focus: true}",
+      "});"
+    ],
+    "description": "Initialize Bootstrap 5 modal"
+  },
+  "Bootstrap 5 Modal Show": {
+    "prefix": "js-bs5-modal-show",
+    "body": [
+      "${1:myModal}.show();"
+    ],
+    "description": "Show Bootstrap 5 modal"
+  },
+  "Bootstrap 5 Modal Hide": {
+    "prefix": "js-bs5-modal-hide",
+    "body": [
+      "${1:myModal}.hide();"
+    ],
+    "description": "Hide Bootstrap 5 modal"
+  },
+  "Bootstrap 5 Modal Toggle": {
+    "prefix": "js-bs5-modal-toggle",
+    "body": [
+      "${1:myModal}.toggle();"
+    ],
+    "description": "Toggle Bootstrap 5 modal"
+  },
+  "Bootstrap 5 Modal Event Listener": {
+    "prefix": "js-bs5-modal-event",
+    "body": [
+      "document.getElementById('${1:exampleModal}').addEventListener('${2:shown.bs.modal}', function (event) {",
+      "\t${3:// Do something...}",
+      "});"
+    ],
+    "description": "Bootstrap 5 modal event listener"
+  },
+  "Bootstrap 5 Tooltip Initialize": {
+    "prefix": "js-bs5-tooltip-init",
+    "body": [
+      "const ${1:tooltipTriggerList} = [].slice.call(document.querySelectorAll('[data-bs-toggle=\"tooltip\"]'));",
+      "const ${2:tooltipList} = ${3:tooltipTriggerList}.map(function (${4:tooltipTriggerEl}) {",
+      "\treturn new bootstrap.Tooltip(${5:tooltipTriggerEl});",
+      "});"
+    ],
+    "description": "Initialize Bootstrap 5 tooltips"
+  },
+  "Bootstrap 5 Tooltip Single": {
+    "prefix": "js-bs5-tooltip-single",
+    "body": [
+      "const ${1:tooltip} = new bootstrap.Tooltip(document.getElementById('${2:example}'), {",
+      "\t${3:placement: 'top',}",
+      "\t${4:title: 'Tooltip text'}",
+      "});"
+    ],
+    "description": "Initialize single Bootstrap 5 tooltip"
+  },
+  "Bootstrap 5 Popover Initialize": {
+    "prefix": "js-bs5-popover-init",
+    "body": [
+      "const ${1:popoverTriggerList} = [].slice.call(document.querySelectorAll('[data-bs-toggle=\"popover\"]'));",
+      "const ${2:popoverList} = ${3:popoverTriggerList}.map(function (${4:popoverTriggerEl}) {",
+      "\treturn new bootstrap.Popover(${5:popoverTriggerEl});",
+      "});"
+    ],
+    "description": "Initialize Bootstrap 5 popovers"
+  },
+  "Bootstrap 5 Popover Single": {
+    "prefix": "js-bs5-popover-single",
+    "body": [
+      "const ${1:popover} = new bootstrap.Popover(document.getElementById('${2:example}'), {",
+      "\t${3:placement: 'top',}",
+      "\t${4:title: 'Popover title',}",
+      "\t${5:content: 'Popover content'}",
+      "});"
+    ],
+    "description": "Initialize single Bootstrap 5 popover"
+  },
+  "Bootstrap 5 Toast Initialize": {
+    "prefix": "js-bs5-toast-init",
+    "body": [
+      "const ${1:toastElList} = [].slice.call(document.querySelectorAll('.toast'));",
+      "const ${2:toastList} = ${3:toastElList}.map(function (${4:toastEl}) {",
+      "\treturn new bootstrap.Toast(${5:toastEl});",
+      "});"
+    ],
+    "description": "Initialize Bootstrap 5 toasts"
+  },
+  "Bootstrap 5 Toast Single": {
+    "prefix": "js-bs5-toast-single",
+    "body": [
+      "const ${1:toastLiveExample} = document.getElementById('${2:liveToast}');",
+      "const ${3:toast} = new bootstrap.Toast(${4:toastLiveExample});",
+      "${5:toast}.show();"
+    ],
+    "description": "Initialize and show single Bootstrap 5 toast"
+  },
+  "Bootstrap 5 Alert Dismiss": {
+    "prefix": "js-bs5-alert-dismiss",
+    "body": [
+      "const ${1:alertList} = document.querySelectorAll('.alert');",
+      "${2:alertList}.forEach(function (${3:alert}) {",
+      "\tnew bootstrap.Alert(${4:alert});",
+      "});"
+    ],
+    "description": "Initialize Bootstrap 5 dismissible alerts"
+  },
+  "Bootstrap 5 Carousel Initialize": {
+    "prefix": "js-bs5-carousel-init",
+    "body": [
+      "const ${1:myCarousel} = new bootstrap.Carousel(document.getElementById('${2:carouselExample}'), {",
+      "\t${3:interval: 5000,}",
+      "\t${4:wrap: true,}",
+      "\t${5:keyboard: true}",
+      "});"
+    ],
+    "description": "Initialize Bootstrap 5 carousel"
+  },
+  "Bootstrap 5 Carousel Control": {
+    "prefix": "js-bs5-carousel-control",
+    "body": [
+      "${1:myCarousel}.${2|next,prev,pause,cycle,to|}(${3:});"
+    ],
+    "description": "Bootstrap 5 carousel control methods"
+  },
+  "Bootstrap 5 Collapse Initialize": {
+    "prefix": "js-bs5-collapse-init",
+    "body": [
+      "const ${1:myCollapsible} = new bootstrap.Collapse(document.getElementById('${2:collapseExample}'), {",
+      "\t${3:toggle: false}",
+      "});"
+    ],
+    "description": "Initialize Bootstrap 5 collapse"
+  },
+  "Bootstrap 5 Collapse Toggle": {
+    "prefix": "js-bs5-collapse-toggle",
+    "body": [
+      "${1:myCollapsible}.toggle();"
+    ],
+    "description": "Toggle Bootstrap 5 collapse"
+  },
+  "Bootstrap 5 Dropdown Initialize": {
+    "prefix": "js-bs5-dropdown-init",
+    "body": [
+      "const ${1:dropdownElementList} = [].slice.call(document.querySelectorAll('.dropdown-toggle'));",
+      "const ${2:dropdownList} = ${3:dropdownElementList}.map(function (${4:dropdownToggleEl}) {",
+      "\treturn new bootstrap.Dropdown(${5:dropdownToggleEl});",
+      "});"
+    ],
+    "description": "Initialize Bootstrap 5 dropdowns"
+  },
+  "Bootstrap 5 Dropdown Single": {
+    "prefix": "js-bs5-dropdown-single",
+    "body": [
+      "const ${1:dropdown} = new bootstrap.Dropdown(document.getElementById('${2:dropdownMenuButton}'));"
+    ],
+    "description": "Initialize single Bootstrap 5 dropdown"
+  },
+  "Bootstrap 5 Offcanvas Initialize": {
+    "prefix": "js-bs5-offcanvas-init",
+    "body": [
+      "const ${1:myOffcanvas} = new bootstrap.Offcanvas(document.getElementById('${2:offcanvasExample}'), {",
+      "\t${3:backdrop: true,}",
+      "\t${4:keyboard: true,}",
+      "\t${5:scroll: false}",
+      "});"
+    ],
+    "description": "Initialize Bootstrap 5 offcanvas"
+  },
+  "Bootstrap 5 Offcanvas Show": {
+    "prefix": "js-bs5-offcanvas-show",
+    "body": [
+      "${1:myOffcanvas}.show();"
+    ],
+    "description": "Show Bootstrap 5 offcanvas"
+  },
+  "Bootstrap 5 Offcanvas Hide": {
+    "prefix": "js-bs5-offcanvas-hide",
+    "body": [
+      "${1:myOffcanvas}.hide();"
+    ],
+    "description": "Hide Bootstrap 5 offcanvas"
+  },
+  "Bootstrap 5 Tab Initialize": {
+    "prefix": "js-bs5-tab-init",
+    "body": [
+      "const ${1:triggerTabList} = [].slice.call(document.querySelectorAll('#${2:myTab} button'));",
+      "${3:triggerTabList}.forEach(function (${4:triggerEl}) {",
+      "\tconst ${5:tabTrigger} = new bootstrap.Tab(${6:triggerEl});",
+      "\t${7:triggerEl}.addEventListener('click', function (event) {",
+      "\t\tevent.preventDefault();",
+      "\t\t${8:tabTrigger}.show();",
+      "\t});",
+      "});"
+    ],
+    "description": "Initialize Bootstrap 5 tabs"
+  },
+  "Bootstrap 5 Scrollspy Initialize": {
+    "prefix": "js-bs5-scrollspy-init",
+    "body": [
+      "const ${1:scrollSpy} = new bootstrap.ScrollSpy(document.body, {",
+      "\ttarget: '${2:#navbar-example}'",
+      "});"
+    ],
+    "description": "Initialize Bootstrap 5 scrollspy"
+  },
+  "Bootstrap 5 Button Toggle": {
+    "prefix": "js-bs5-button-toggle",
+    "body": [
+      "const ${1:button} = document.getElementById('${2:myButton}');",
+      "${3:button}.addEventListener('click', function () {",
+      "\t${4:button}.classList.toggle('active');",
+      "});"
+    ],
+    "description": "Bootstrap 5 button toggle functionality"
+  },
+  "Bootstrap 5 Form Validation": {
+    "prefix": "js-bs5-form-validation",
+    "body": [
+      "(function() {",
+      "\t'use strict';",
+      "\twindow.addEventListener('load', function() {",
+      "\t\tconst ${1:forms} = document.getElementsByClassName('needs-validation');",
+      "\t\tconst ${2:validation} = Array.prototype.filter.call(${3:forms}, function(${4:form}) {",
+      "\t\t\t${5:form}.addEventListener('submit', function(event) {",
+      "\t\t\t\tif (${6:form}.checkValidity() === false) {",
+      "\t\t\t\t\tevent.preventDefault();",
+      "\t\t\t\t\tevent.stopPropagation();",
+      "\t\t\t\t}",
+      "\t\t\t\t${7:form}.classList.add('was-validated');",
+      "\t\t\t}, false);",
+      "\t\t});",
+      "\t}, false);",
+      "})();"
+    ],
+    "description": "Bootstrap 5 form validation"
+  },
+  "Bootstrap 5 Event Listener": {
+    "prefix": "js-bs5-event-listener",
+    "body": [
+      "document.getElementById('${1:myElement}').addEventListener('${2:show.bs.modal}', function (event) {",
+      "\t${3:// Related target}",
+      "\tconst ${4:relatedTarget} = event.relatedTarget;",
+      "\t${5:// Do something...}",
+      "});"
+    ],
+    "description": "Bootstrap 5 component event listener"
+  },
+  "Bootstrap 5 Dispose Component": {
+    "prefix": "js-bs5-dispose",
+    "body": [
+      "${1:myComponent}.dispose();"
+    ],
+    "description": "Dispose Bootstrap 5 component"
+  },
+  "Bootstrap 5 Get Instance": {
+    "prefix": "js-bs5-get-instance",
+    "body": [
+      "const ${1:myComponent} = bootstrap.${2:Modal}.getInstance(document.getElementById('${3:myModal}'));"
+    ],
+    "description": "Get Bootstrap 5 component instance"
+  },
+  "Bootstrap 5 Get Or Create Instance": {
+    "prefix": "js-bs5-get-or-create-instance",
+    "body": [
+      "const ${1:myComponent} = bootstrap.${2:Modal}.getOrCreateInstance(document.getElementById('${3:myModal}'));"
+    ],
+    "description": "Get or create Bootstrap 5 component instance"
+  },
+  "Bootstrap 5 Data API Disable": {
+    "prefix": "js-bs5-data-api-disable",
+    "body": [
+      "// Disable Bootstrap Data API",
+      "document.addEventListener('DOMContentLoaded', function () {",
+      "\tbootstrap.${1:Modal}.Default.keyboard = false;",
+      "\tbootstrap.${2:Modal}.Default.backdrop = 'static';",
+      "});"
+    ],
+    "description": "Disable Bootstrap 5 data API"
+  },
+  "Bootstrap 5 Theme Switch": {
+    "prefix": "js-bs5-theme-switch",
+    "body": [
+      "const ${1:getStoredTheme} = () => localStorage.getItem('theme');",
+      "const ${2:setStoredTheme} = theme => localStorage.setItem('theme', theme);",
+      "",
+      "const ${3:getPreferredTheme} = () => {",
+      "\tconst ${4:storedTheme} = ${5:getStoredTheme}();",
+      "\tif (${6:storedTheme}) {",
+      "\t\treturn ${7:storedTheme};",
+      "\t}",
+      "\treturn window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';",
+      "};",
+      "",
+      "const ${8:setTheme} = theme => {",
+      "\tif (theme === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches) {",
+      "\t\tdocument.documentElement.setAttribute('data-bs-theme', 'dark');",
+      "\t} else {",
+      "\t\tdocument.documentElement.setAttribute('data-bs-theme', theme);",
+      "\t}",
+      "};",
+      "",
+      "${9:setTheme}(${10:getPreferredTheme}());"
+    ],
+    "description": "Bootstrap 5 dark/light theme switcher"
+  }
+}
